@@ -14,7 +14,7 @@ import {
   CustomerProfile
 } from './services/supabaseService';
 
-const API_BASE = 'http://localhost:5000';
+const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:5000' : 'https://axionix-backend.vercel.app';
 const REGISTERED_USERS_KEY = 'axionix_registered_users';
 
 interface BrandItem {

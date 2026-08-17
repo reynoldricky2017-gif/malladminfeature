@@ -4,7 +4,7 @@ import { MOCK_STORES } from '../../data/mockData';
 import { Store, MallFloor, MallZone } from '../../types';
 import { fetchFloorsAndZonesFromSupabase, fetchStoresFromSupabase } from '../../services/supabaseService';
 import { BrandLogo } from '../BrandLogo';
-import { MallFloorMap } from '../../../../mall-twin/src/MallFloorMap';
+import { MallFloorMap } from '../MallFloorMap';
 
 interface MallOverviewViewProps {
   onSelectStore: (store: Store) => void;
